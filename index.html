@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="css/style.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Tarea 5 Uso de Javascript</h1>
+        <p>Ejemplos de uso de la sintaxis de Javascript</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Uso del if...else</h2>
+            <div>
+                <input id="inputemail" class="form-control" type="email" placeholder="email">
+                <button onclick="validaremail()" class="btn btn-primary">Verificar correo</button>
+                <div id="resultadoemail" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso del switch para mostrar los meses del año</h2>
+            <div>
+                <input id="inputmes" class="form-control" type="number" placeholder="digite el número del mes">
+                <button onclick="validarmes()" class="btn btn-primary">Mostrar mes</button>
+                <div id="resultadomes" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso del try/catch/throw</h2>
+            <div>
+                <input id="inputtipodato" class="form-control" type="text" placeholder="digite un texto">
+                <button onclick="validartexto()" class="btn btn-primary">Mostrar try catch</button>
+                <div id="resultadotexto" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso del for while y do while para mostrar los números desde el 1 hasta el 10</h2>
+            <div>
+                <button onclick="listanumeros()" class="btn btn-primary">Mostrar bucles</button>
+                <div id="resultadonumeros" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso de Asignación y Comparación, Operadores aritméticos y Operadores lógicos </h2>
+            <div>
+                <button onclick="ejemplosOperadores()" class="btn btn-primary">Mostrar Operadores</button>
+                <div id="resultadoOperadores" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso del Math para mostrar el numero ingresado elevado al cuadrado y el objeto number para convertir
+                texto a número</h2>
+            <div>
+                <input id="inputnumeroelevado" class="form-control" type="number" placeholder="digite un número">
+                <button onclick="numeroelevado()" class="btn btn-primary">Mostrar uso del Math y Number</button>
+                <div id="resultadomath" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso de Object Date para mostrar la fecha del dia de hoy </h2>
+            <div>
+                <button onclick="obtenerfecha()" class="btn btn-primary">Obtener fecha</button>
+                <div id="resultadofecha" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso de Cadenas literales y Objeto String </h2>
+            <div>
+                <button onclick="mostrarCadenas()" class="btn btn-primary">Obtener cadenas</button>
+                <div id="resultadocadena" class="resultado"></div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Uso de Arreglos normales y arreglos tipados </h2>
+            <div>
+                <button onclick="mostrarArreglos()" class="btn btn-primary">Obtener arreglos</button>
+                <div id="resultadoarreglos" class="resultado"></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Uso del DOM </h2>
+            <div>
+                <div id="miDiv" class="caja">Div con ID</div>
+                <div class="caja">Segundo div con clase</div>
+                <p>Este es un párrafo</p>
+                <span class="caja especial">Soy un span especial</span>
+                <button onclick="mostrarElementos()" class="btn btn-primary">Obtener Elementos</button>
+                <div id="resultadoElementos" class="resultado"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <script src="js/sintaxisbasica.js"></script>
+</body>
+
+</html>

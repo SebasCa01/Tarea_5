@@ -1,0 +1,111 @@
+header{
+    background-color: coral;
+    text-align: center;
+}
+
+.resultado{
+    background-color: #CED4D3;
+    min-height: 30px;
+    margin: 10px;
+}
+
+section {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px black;
+    padding: 20px;
+    margin: 15px;
+}
+
+section:hover {
+    box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+.btn {
+    background-color: #CCA9DD;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    padding: 8px 16px;
+    display: block;
+    margin: 10px auto;
+    text-align: center;
+}
+
+
+header {
+  background-color: #1DCDFE;
+  text-align: center;
+  color: white;
+  padding: 25px 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+section {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  margin-bottom: 25px;
+  transition: box-shadow 0.3s ease;
+}
+
+section:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+section h2 {
+  color: #CCA9DD;
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.btn {
+  background-color: #CCA9DD;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  padding: 10px 18px;
+  display: block;
+  margin: 10px auto;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #CCA9DD;
+}
+
+input.form-control {
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.resultado {
+  background-color: #e9ecef;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-top: 10px;
+  min-height: 35px;
+  font-size: 0.95rem;
+  color: #212529;
+}
